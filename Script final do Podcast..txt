@@ -1,0 +1,38 @@
+Script Inicial do Podcast.
+
+Nome do Podcast:
+
+🤖 2. Sistemático – Onde a Mente e o Código se Encontram.
+
+Faz alusão a “O Sistema” (como as corporações tech) e ao pensamento lógico, mas com tom de “humanização do algoritmo”.
+
+
+🎙️ Abertura do Podcast – “Sistemático”
+🎧 Vinheta sonora (5 a 7 segundos)
+
+(som futurista, com batidas eletrônicas suaves e um leve efeito de inicialização de sistema, tipo “boot” de computador)
+📡 Efeito sonoro: zumbido tecnológico → bip → som de circuito se ativando.
+🎵 Locução com voz firme e entusiasmada:
+
+“Seja bem-vindo ao Sistemático — onde a mente e o código se encontram!”
+
+🗣️ Introdução falada (aprox. 30 segundos)
+
+“Você está ouvindo o Sistemático, o podcast que decodifica o universo das máquinas criativas.
+Aqui, a tecnologia ganha alma e o raciocínio humano encontra o poder dos algoritmos.
+A cada episódio, vamos mergulhar nas tendências, nas ferramentas e nos impactos da nova era digital — tudo isso com aquele toque nerd que só quem vive entre bits e cafés entende.
+Prepare-se, porque o futuro já começou... e está pensando!”
+
+🔊 Onde gerar a voz da introdução (IA Generativa de Voz)
+
+🎙️ 1. ElevenLabs → ⭐ Minha recomendação principal
+
+Idioma do site: inglês (mas é bem simples de usar, interface limpa e intuitiva).
+
+Vozes em português brasileiro: ✅ Sim, várias opções com sotaque natural e fluidez excelente.
+
+Pontos fortes: qualidade altíssima, fala muito natural, controle de emoção e pausas.
+
+Pontos fracos: precisa se cadastrar e o plano gratuito tem limite mensal de minutos.
+
+💡 Dica: você pode traduzir o site automaticamente no navegador (botão direito → “Traduzir para o português”) e usar normalmente.

@@ -1,0 +1,64 @@
+📄 PROMPTS UTILIZADOS PARA CRIAR O PODCAST
+
+(Organizados na ordem lógica do desenvolvimento do projeto)
+
+1. Criação da pauta / ideia inicial
+
+Prompt:
+
+Quero criar um podcast sobre Inteligência Artificial Generativa, explicando de forma simples o que é, como funciona e quais os impactos positivos e negativos no mercado de trabalho. Preciso de uma pauta clara, objetiva e interessante para iniciantes.
+
+2. Criação do roteiro completo
+
+Prompt:
+
+Com base na pauta, escreva o roteiro completo para um episódio de podcast de 6 a 8 minutos. Use linguagem acessível, natural, envolvente e com ritmo de fala. Inclua:
+
+introdução
+
+explicação leve sobre IAG
+
+pontos positivos
+
+pontos negativos
+
+conselhos para profissionais
+
+conclusão motivadora
+Tudo com foco em clareza e impacto.
+
+3. Ajustes no roteiro para melhorar a fluidez
+
+Prompt:
+
+Reescreva o roteiro deixando ele mais natural, fluido e com tom de apresentação falada, mantendo o conteúdo original mas deixando mais leve para gravação.
+
+4. Geração do texto final para narração
+
+Prompt:
+
+Transforme o roteiro em um texto final para ser lido em voz alta durante a gravação, com pausas sugeridas, transições suaves e sem termos complicados.
+
+5. Criação da música de fundo
+
+Prompt:
+
+Gere um arquivo de música de fundo instrumental leve e tecnológica, sem voz, com cerca de 10 a 15 segundos, própria para podcast com tema de tecnologia e Inteligência Artificial.
+
+6. Ajuste da música
+
+Prompt:
+
+Ajuste a música para ficar mais suave e com atmosfera moderna, própria para uma introdução de podcast sobre IA.
+
+7. Criação da capa do podcast
+
+Prompt (para a imagem):
+
+Crie a imagem de capa do podcast com tema Inteligência Artificial Generativa. Estilo: ilustração digital moderna, profissional, com elementos de tecnologia, cérebro artificial, luz azul, e composição limpa. Formato quadrado (1:1) próprio para plataformas como Spotify e YouTube Music.
+
+8. Exportação do áudio final
+
+Prompt:
+
+Gere o arquivo final do áudio narrado com qualidade de podcast, preservando o ritmo natural do texto e mantendo clareza e tom profissional.

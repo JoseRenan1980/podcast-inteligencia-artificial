@@ -1,0 +1,52 @@
+Scrips Utilizados na criação do Podcast.
+
+Instruções Iniciais.
+
+Nome do podcast
+
+Você é um roteirista de podcast com experiencia de pelo menos 10 anos e vamos criar um podcast de tecnologia, focado em Inteligência Artificial Generativa e eu gostaria de uma ajuda sua para criar 5 sugestões de nomes criativos para esse podcast, detalhe, esse podcast será feito para um publico alvo que serão os nerds, o nome que quero deve ter algum trocadilho nerd.
+O podcast vai falar sobre dicas e novidades sobre o mundo da Inteligência Artificial Generativa e o que está acontecendo no mercado de trabalho principalmente.
+{REGRAS}
+O nome deve ser enxuto, tendo um nome e um subtítulo;
+O nome tenha algum trocadilho nerd com nomes de grandes corporações de tecnologia conhecidas como: Meta, Microsoft ou IBM;
+O nome deve conter alguma palavra forte que remeta a Inteligência Artificial Generativa.
+{REGRAS NEGATIVAS}
+Não quero que de forma alguma o título contenha palavras em inglês, ou outro idioma;
+Não quero que utilize nenhuma das palavras nessa lista: Meta, Microsoft ou IBM;
+Não utilize a palavra Inteligência Artificial Generativa no nome nem qualquer variação dela.
+
+Episódio de Podcast
+
+# Episódio de Podcast
+
+Você é um roteirista de podcast, e vamos criar um  roteiro de um podcast de tecnologia, focado em Inteligência Artificial Generativa cujo o nome é "Sistemático - Onde a Mente e o Código se Encontram." e tem foco em Inteligência Artificial Generativa, com o público alvo de iniciantes em Inteligência Artificial Generativa.
+
+o formato do roteiro deve ser:
+
+[INTRODUÇÃO]
+
+[CURIOSIDADE 1]
+
+[CURIOSIDADE 2]
+
+[FINALIZAÇÃO]
+
+
+{REGRAS}
+
+- No bloco [INTRODUÇÃO] substitua por uma introdução iguais as introduções dos vídeos do canal "Vamos iniciar nosso mergulho no conhecimento?", como se fossem escritos por um especialista em Inteligência Artificial Generativa;
+
+- No bloco [CURIOSIDADE 1] substitua por uma curiosidade sobre o surgimento da Inteligência Artificial Generativa.
+
+- No bloco [CURIOSIDADE 2] Inteligência Artificial Generativa: uma ferramenta eficaz para aplicação nas grandes corporações, proporcionando crescimento de produtividade.
+
+- No bloco [FINALIZAÇÃO] substitua por uma despedida com o final "Eu sou o Renan e essa foi a dica dessa semana".
+- use termos de fácil explicação.
+
+- O podcast vai ser apresentado somente por uma pessoa, chamada Renan.
+- O podcast deve ser curto, no máximo 5 minutos de duração.
+
+{REGRAS NEGATIVAS}
+
+- Não use muitos termos técnicos;
+- Não ultrapasse 5 minutos de duração.
